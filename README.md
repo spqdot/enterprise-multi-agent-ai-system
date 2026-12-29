@@ -69,6 +69,18 @@ Features:
 - Analyse profit margins and order volumes.
 - Display detailed sales data.
 
+
+## Project Screenshots
+
+### Microsoft Azure AI Foundry – Four AI Agents
+
+![Four AI Agents](screenshots/foundry-agents.png)
+
+### Enterprise Sales Analytics Dashboard
+
+![Sales Analytics Dashboard](screenshots/sales-dashboard.png)
+
+
 ## Technology Stack
 
 | Technology | Purpose |
